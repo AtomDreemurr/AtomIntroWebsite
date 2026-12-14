@@ -1,0 +1,81 @@
+@font-face {
+    font-family: 'Determination';
+    src: url('fonts/DeterminationMono.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Mercy';
+    src: url('fonts/mercy.otf.woff2') format('truetype');
+}
+
+html {
+	font-family: 'Determination';
+}
+
+body{
+	color: white;
+	background-image: url("img/battlebg.gif");
+    background-position: center;
+	cursor: url("img/heartC.png"), auto;
+}
+
+#btn{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+button {
+	font-family: 'Mercy';
+    font-size: 35px;
+    padding: 10px 20px;
+    border: 2px orange solid;
+    background-color: black;
+    color: orange;
+    box-shadow: 0 8px 0 orange;
+	cursor: url("img/heartC.png"), auto;
+  }
+
+button:active {
+    box-shadow: none;
+    transform: translateY(8px);
+  }
+
+.textbox {
+	background-color: black;
+    border: 4px white solid;
+    padding: 15px;
+    max-width: 400px;
+    margin: 20px auto;
+	font-size: 25px;
+	display: flex;
+	align-items: center;
+	gap: 30px; 
+	
+}
+
+#bigbox {
+	background-color: black;
+	border: 4px white solid;
+	padding: 20px 50px 20px 50px;
+	max-width: 600px;
+	min-height: 300px;
+	margin: 30px auto;
+	font-size: 25px;
+}
+
+#bigbox .pics {
+	/*display: flex;
+	gap: 15px;
+	justify-content: center;*/
+	text-align: center;
+}
+
+
+.color {
+	color: yellow;
+}
+
+#act {
+	font-size: 35px;
+}
