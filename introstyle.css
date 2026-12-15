@@ -19,7 +19,7 @@ body{
 	cursor: url("img/heartC.png"), auto;
 }
 
-#btn{
+#btn, #btnMusic{
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -76,6 +76,12 @@ button:active {
 	color: yellow;
 }
 
-#act {
+#sword {
 	font-size: 35px;
 }
+
+.interests img {
+	vertical-align: bottom;
+}
+
+
