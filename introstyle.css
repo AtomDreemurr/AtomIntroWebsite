@@ -19,10 +19,58 @@ body{
 	cursor: url("img/heartC.png"), auto;
 }
 
-#btn, #btnMusic{
+#btnMusic, #btn {
 	display: flex;
-	justify-content: center;
+	max-width: 840px;
+	margin: 0 auto;
+}
+
+#btnMusic {
+	justify-content: flex-start;
+	transform:translateX(-52px);
+}
+
+#btn {
+	justify-content: flex-end;
+	transform:translateX(55px);
+}
+#mewtxt{
+	background-color: black;
+    border: 4px white solid;
+    padding: 15px;
+    max-width: 400px;
+    margin: 20px auto;
+	font-size: 25px;
+	display: flex;
 	align-items: center;
+	transform: translateX(-15px);
+	gap: 30px; 
+}
+
+.smallbox img{
+	vertical-align: middle;
+}
+
+#smallBox{
+	transform: translateY(-80px);
+	font-size: 15px;
+
+}
+
+#imgMusic{
+	text-align:center;
+}
+
+a {
+	text-decoration: none;
+}
+
+.linktext {
+	text-decoration: underline;
+}
+
+#move{
+	transform: translateY(-180px);
 }
 
 button {
@@ -41,18 +89,28 @@ button:active {
     transform: translateY(8px);
   }
 
-.textbox {
-	background-color: black;
-    border: 4px white solid;
-    padding: 15px;
-    max-width: 400px;
-    margin: 20px auto;
-	font-size: 25px;
+.layout {
 	display: flex;
-	align-items: center;
-	gap: 30px; 
-	
+	justify-content: center;
+	align-items: flex-start;
+	gap: 20px;
+	flex-wrap: wrap;
 }
+
+.side {
+	width: 220px;
+}
+
+.smallbox {
+	background-color: black;
+	border: 4px white solid;
+	padding: 15px;
+	margin-bottom: 100px;
+	font-size: 20px;
+	
+/* 	transform: translateY(-40px);*/
+}
+
 
 #bigbox {
 	background-color: black;
@@ -60,7 +118,7 @@ button:active {
 	padding: 20px 50px 20px 50px;
 	max-width: 600px;
 	min-height: 300px;
-	margin: 30px auto;
+	margin: 0;
 	font-size: 25px;
 }
 
@@ -83,5 +141,4 @@ button:active {
 .interests img {
 	vertical-align: bottom;
 }
-
 
