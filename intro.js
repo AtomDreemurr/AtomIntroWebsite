@@ -1,5 +1,7 @@
 const clickSound = new Audio("sounds/click.mp3");
 const music = new Audio("sounds/comosedice.ogg");
+const imgMusic = document.getElementById("imgMusic");
+
 music.loop = true;
 music.volume = 0.5;
 
@@ -15,7 +17,9 @@ document.getElementById("bttn").addEventListener("click", () => {
 
 	if (music.paused) {
 		music.play();
+		imgMusic.innerHTML = '<img src="img/crystalHeart.gif" width="100px">';
 	} else {
 		music.pause();
+		imgMusic.innerHTML = '<img src="img/crystalHeart.png" width="100px">';
 	}
 });
